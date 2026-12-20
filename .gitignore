@@ -1,0 +1,21 @@
+
+# Compiled Java files
+*.class
+
+# Build folders
+build/
+target/
+
+# IDE files
+.metadata/
+.settings/
+.classpath
+.project
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.*
+
